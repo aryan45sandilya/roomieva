@@ -61,7 +61,7 @@ A lovely room with the wrong flatmate is still the wrong home. Most listing site
 You need Node.js 20 or newer.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/aryan45sandilya/roomieva.git
 cd roomieva
 npm install
 npm run dev
